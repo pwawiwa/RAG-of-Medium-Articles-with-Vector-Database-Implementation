@@ -1,0 +1,7 @@
+# Cleaning configuration for Medium articles
+min_text_len: 200
+lowercase: true
+remove_urls: true
+remove_emails: true
+strip_html: true
+drop_short: true

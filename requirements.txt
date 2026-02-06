@@ -1,0 +1,17 @@
+streamlit
+python-dotenv
+pandas
+python-dateutil
+beautifulsoup4
+pyarrow
+wordcloud
+matplotlib
+nltk
+scikit-learn
+Pillow
+chromadb
+openai
+fastapi
+uvicorn
+numpy
+duckdb
